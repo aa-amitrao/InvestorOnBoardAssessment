@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "InvestorRegistration.API.Controllers.InvestorController",
+    "Method": "RegisterInvestor",
+    "RelativePath": "api/Investor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "InvestorRegistration.Application.DTOs.InvestorRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvestorRegistration.API.Controllers.InvestorController",
+    "Method": "GetAll",
+    "RelativePath": "api/Investor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvestorRegistration.API.Controllers.InvestorController",
+    "Method": "GetById",
+    "RelativePath": "api/Investor/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvestorRegistration.API.Controllers.InvestorController",
+    "Method": "UpdateInvestor",
+    "RelativePath": "api/Investor/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "InvestorRegistration.Application.DTOs.InvestorRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvestorRegistration.API.Controllers.InvestorController",
+    "Method": "DeleteInvestor",
+    "RelativePath": "api/Investor/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

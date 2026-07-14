@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "zIJIpLmTIqfBSwnc6W4YY5JrAV6fRLhR63MwUWxbeOk=",
+  "Source": "InvestorRegistration.API",
+  "BasePath": "_content/InvestorRegistration.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
